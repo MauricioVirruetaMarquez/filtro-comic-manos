@@ -119,7 +119,6 @@ def aplicar_en_marco(
         dtype=np.int32,
     )
 
-    # Evita mostrar ruido cuando las yemas están prácticamente juntas.
     if abs(cv2.contourArea(marco)) < 1_500:
         return fotograma, marco
 
